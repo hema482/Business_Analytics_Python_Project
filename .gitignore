@@ -1,0 +1,11 @@
+# Original dataset (contains customer information)
+ai_data_analytics_practice_pack.xlsx
+
+# Python generated files
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment files
+.venv/
+venv/
+.env
